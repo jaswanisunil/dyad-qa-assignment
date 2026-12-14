@@ -11,9 +11,9 @@ export function generateUniqueUser(): UserData {
     )}`;
 
     return {
-        firstName: 'Sunil',
+        firstName: 'QA',
         lastName: 'Automation',
-        email: `sunil.qa.${uniqueId}@example.com`,
+        email: `qa.user.${uniqueId}@example.com`,
         password: 'Test@12345',
     };
 }
